@@ -71,7 +71,7 @@ Full list: [ORCID](https://orcid.org/0000-0003-1555-2046) · [Google Scholar](ht
 - **Integrated MSc, Biotechnology & Bioinformatics**, Yogi Vemana University, India (2015)
 
 ## GitHub stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=SurendraGulla&show_icons=true&hide_border=true&count_private=true)
+![GitHub streak](https://streak-stats.demolab.com/?user=SurendraGulla&hide_border=true)
 
 ## Contact
 - Email: sgulla@buffalo.edu
