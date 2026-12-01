@@ -4,6 +4,7 @@ Postdoctoral researcher in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogal
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1555--2046-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1555-2046)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surendra-g-4b0827201/)
 [![Lab](https://img.shields.io/badge/Lab-Adelaiye--Ogala%20Laboratory-005BBB)](https://adelaiye-ogala-laboratory.com/)
 
 ## Currently working on
@@ -34,6 +35,9 @@ Postdoctoral researcher in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogal
 
 Full list: [ORCID](https://orcid.org/0000-0003-1555-2046) · [Google Scholar](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
 
+## Awards
+- **First place, poster competition**, UB Cancer Research Symposium (2023): "Posttranslational Modification of the Glucocorticoid Receptor in Treatment-Resistant Prostate Cancers" ([UB Medicine news](https://medicine.buffalo.edu/alumni/classnotes/news.host.html/content/shared/smbs/news/2023/10/pili-cancer-research-symposium-17804.detail.html))
+
 ## Stack
 R · Python · Bash · Snakemake · Nextflow · Docker
 
@@ -44,4 +48,5 @@ R · Python · Bash · Snakemake · Nextflow · Docker
 - Lab: [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/), 875 Ellicott Street, Buffalo, NY 14203
 - ORCID: [0000-0003-1555-2046](https://orcid.org/0000-0003-1555-2046)
 - Google Scholar: [Surendra Gulla](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
+- LinkedIn: [surendra-g-4b0827201](https://www.linkedin.com/in/surendra-g-4b0827201/)
 - GitHub: [github.com/SurendraGulla](https://github.com/SurendraGulla)
