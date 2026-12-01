@@ -1,6 +1,8 @@
 # Surendra Gulla, PhD — Postdoc | Bioinformatician
 
-Postdoctoral researcher in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/) (PI: Remi Adelaiye-Ogala, PhD), Division of Hematology/Oncology, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo. I integrate ChIP-seq, ATAC-seq, RNA-seq, proteomics and single-cell data to study transcription-factor (AR/GR) reprogramming and treatment resistance in prostate cancer.
+Postdoctoral Associate in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/) (PI: Remi Adelaiye-Ogala, PhD), Division of Hematology/Oncology, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo.
+
+I'm a translational cancer biologist and computational genomics specialist. I study transcriptional and chromatin-driven therapy resistance in castration-resistant prostate cancer (CRPC), and I combine PDX, organoid and CRISPR-Cas9 models with ChIP-seq, single-cell RNA/ATAC-seq and bulk transcriptomic analysis. In my first-author paper in *Cancer Research* (2026), I identified MECOM/EVI1 as a driver of AR-reprogrammed, enzalutamide-resistant CRPC. I received the 2025 AACR Scholar-in-Training Award (Prostate Cancer Foundation).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1555--2046-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1555-2046)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
@@ -8,45 +10,70 @@ Postdoctoral researcher in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogal
 [![Lab](https://img.shields.io/badge/Lab-Adelaiye--Ogala%20Laboratory-005BBB)](https://adelaiye-ogala-laboratory.com/)
 
 ## Currently working on
-- MECOM-driven AR cistrome reprogramming in treatment-resistant CRPC (ChIP-seq, ATAC-seq, RNA-seq)
-- AKT1-dependent GR-S134 phosphorylation and reprogrammed glucocorticoid receptor signaling after AR blockade
-- Multi-omic characterization of prostate cancer PDX and organoid models, including models from patients of African ancestry
+- MECOM/EVI1 as an AR-recruited co-activator that sustains super-enhancer-driven transcription in enzalutamide-resistant CRPC, and PARP inhibition (talazoparib) as a way to target it
+- AKT1-mediated post-translational modification of the glucocorticoid receptor (GR) as a resistance mechanism to AR-targeted therapy
+- PDX models built directly from clinical biopsies, including a de novo neuroendocrine PDX/organoid model from a patient of African ancestry
+- Patient-derived CTCs and matched organoids that link liquid-biopsy and tissue models of resistance
 
 ## Open to collaboration on
-- ChIP-seq / ATAC-seq analysis and transcription-factor cistrome studies
-- Multi-omics integration (RNA, chromatin, proteomics, single-cell)
-- Clinical cohort and survival analysis in advanced prostate cancer
+- ChIP-seq / ATAC-seq and transcription-factor cistrome and regulon analysis
+- Single-cell multi-omics (scRNA-seq / scATAC-seq) from PDX, organoid and patient tumor material
+- Preclinical therapeutic studies in PDX and organoid models of advanced prostate cancer
 
 ## Expertise
-- **ChIP-seq / ATAC-seq:** Bowtie2/BWA (GRCh38), MACS2 peak calling, DiffBind differential binding, ChIPseeker annotation, HOMER/MEME motif analysis, deepTools tracks
-- **Multi-omics integration:** MOFA+, DESeq2, WGCNA, survival analysis (survival/survminer)
-- **Single-cell:** Seurat v5, Scanpy, Monocle3, scVelo, ArchR
-- **Variant calling:** Mutect2, Manta, XenofilteR for PDX host-read removal
-- **Clinical cohorts:** SU2C/PCF, TCGA-PRAD, cBioPortal, GEO
-- **Reproducibility:** Snakemake/Nextflow, renv, conda, Docker, Git
+**Computational**
+- **ChIP-seq / ATAC-seq:** Bowtie2/BWA (GRCh38), MACS2, DiffBind, ChIPseeker, HOMER/MEME motifs, deepTools tracks
+- **Single-cell:** Seurat v5, Scanpy, ArchR, Monocle3, scVelo
+- **Bulk & multi-omics:** DESeq2, WGCNA, MOFA+, survival analysis (survival/survminer)
+- **PDX genomics:** XenofilteR host-read removal, Mutect2, Manta
+- **Cohorts:** SU2C/PCF, TCGA-PRAD, cBioPortal, GEO
+- **Reproducibility:** R, Python, Bash, Snakemake/Nextflow, renv, conda, Docker, Git
+
+**Experimental**
+- PDX generation and maintenance; 3D organoid and spheroid drug screening; CTC isolation
+- CRISPR-Cas9, shRNA, lentiviral transduction, ChIP-seq, RIME, Western blot, RT-PCR, ELISA
+- In vivo pharmacology: castration surgery, chemical carcinogenesis, oral/IP/IV/IM/SC dosing (NSG, C57, BALB/c)
+- Flow cytometry (LSR II, Fortessa), IHC, immunofluorescence, live-cell imaging
+- CRPC models: LNCaP, C4-2B, C4-2B-ER, CWR-R1, LREX, PC-3, DU-145
 
 ## Selected publications
 - **Gulla S**, Sharma T, Gardner E, et al., Adelaiye-Ogala R. MECOM function is critical for AR-driven treatment-resistant prostate cancer. *Cancer Research* 2026;86(9):2143–2160. [doi:10.1158/0008-5472.CAN-25-1720](https://doi.org/10.1158/0008-5472.CAN-25-1720)
-- **Gulla S**, Sharma TK, Gardner E, et al. MECOM a novel player in AR-driven treatment resistant castration-resistant prostate cancer. *Cancer Research* 2025;85(8_Suppl_1):1324 (AACR abstract).
-- **Gulla S**, Gardner E, Shyam Sundar S, et al., Adelaiye-Ogala R. Posttranslational modification in glucocorticoid receptor in treatment resistant prostate cancers. *Cancer Research* 2024;84(6_Suppl):1953 (AACR abstract).
-- **Gulla S**, Bard JE, VanderWeele DJ, Kelly K, Adelaiye-Ogala R. EVI1 oncogenic role in non-canonical AR driven lethal prostate cancer. *Cancer Research* 2023;83(11_Suppl):B003 (AACR abstract).
-- **Gulla S**, Reddy MC, Reddy VC, et al. Role of thymus in health and disease. *International Reviews of Immunology* 2023;42(5):347–363.
-- **Gulla S**, Lomada D, Araveti PB, et al. Titanium dioxide nanotubes conjugated with quercetin function as an effective anticancer agent by inducing apoptosis in melanoma cells. *Journal of Nanostructure in Chemistry* 2021;11(4):721–734.
+- **Gulla S**, et al. Anti-inflammatory, anti-bacterial, and anti-cancer activities of Ag nanoparticles generated by *Plectranthus amboinicus*. *Inorganic Chemistry Communications* 2024;167:112702.
+- **Gulla S**, Lomada D, Reddy MC. Anti-inflammatory and antioxidant activity of titanium dioxide nanotubes conjugated with quercetin. *Chemistry & Biodiversity* 2023:e202301188. [doi:10.1002/cbdv.202301188](https://doi.org/10.1002/cbdv.202301188)
+- **Gulla S**, Reddy MC, Reddy VC, et al. Role of thymus in health and disease. *International Reviews of Immunology* 2022. [doi:10.1080/08830185.2022.2064461](https://doi.org/10.1080/08830185.2022.2064461)
+- **Gulla S**, Reddy VC, Araveti PB, et al. Synthesis of titanium dioxide nanotubes (TNT) conjugated with quercetin and its in vivo antitumor activity against skin cancer. *Journal of Molecular Structure* 2022;1249:131556. [doi:10.1016/j.molstruc.2021.131556](https://doi.org/10.1016/j.molstruc.2021.131556)
+- **Gulla S**, Lomada D, Araveti PB, et al. Titanium dioxide nanotubes conjugated with quercetin function as an effective anticancer agent by inducing apoptosis in melanoma cells. *Journal of Nanostructure in Chemistry* 2021;11(4):721–734. [doi:10.1007/s40097-021-00396-8](https://doi.org/10.1007/s40097-021-00396-8)
+- **Gulla S**, Lomada D, Lade A, Pallu R, Reddy MC. Role of prostaglandins in multiple sclerosis. *Current Pharmaceutical Design* 2020;26:730–742. [doi:10.2174/1381612826666200107141328](https://doi.org/10.2174/1381612826666200107141328)
+- **Gulla S**, et al. Recent advances in nanoparticles-based strategies for cancer therapeutics and antibacterial applications. *Methods in Microbiology* 2019;46:255–293. [doi:10.1016/bs.mim.2019.03.003](https://doi.org/10.1016/bs.mim.2019.03.003)
 
 Full list: [ORCID](https://orcid.org/0000-0003-1555-2046) · [Google Scholar](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
 
-## Awards
-- **First place, poster competition**, UB Cancer Research Symposium (2023): "Posttranslational Modification of the Glucocorticoid Receptor in Treatment-Resistant Prostate Cancers" ([UB Medicine news](https://medicine.buffalo.edu/alumni/classnotes/news.host.html/content/shared/smbs/news/2023/10/pili-cancer-research-symposium-17804.detail.html))
+## Recent conference abstracts (AACR)
+- **Gulla S**, et al. AKT1-mediated post-translational modification of the glucocorticoid receptor drives resistance to prostate cancer therapy. *Cancer Research* 2026;86(7_Suppl):332.
+- **Gulla S**, Sharma TK, Gardner E, et al., Adelaiye-Ogala R. MECOM, a novel player in AR-driven treatment-resistant CRPC. *Cancer Research* 2025;85(8_Suppl_1):1324. [doi:10.1158/1538-7445.AM2025-1324](https://doi.org/10.1158/1538-7445.AM2025-1324)
+- Rodriguez D, **Gulla S**, Sharma T, et al., Adelaiye-Ogala RM. Targeted genetic profiling of a de novo neuroendocrine PDX and organoid model of prostate cancer from a patient of African ancestry. *Cancer Research* 2025;85(8_Suppl_1):1283.
+- **Gulla S**, et al. Posttranslational modification in the glucocorticoid receptor in treatment-resistant prostate cancers. *Cancer Research* 2024;84(6_Suppl):1953. [doi:10.1158/1538-7445.AM2024-1953](https://doi.org/10.1158/1538-7445.AM2024-1953)
+- **Gulla S**, et al. EVI1 oncogenic role in non-canonical AR-driven lethal prostate cancer. *Cancer Research* 2023;83(11_Suppl):B003. [doi:10.1158/1538-7445.PRCA2023-B003](https://doi.org/10.1158/1538-7445.PRCA2023-B003)
 
-## Stack
-R · Python · Bash · Snakemake · Nextflow · Docker
+## Awards
+- **AACR Scholar-in-Training Award**, Prostate Cancer Foundation (2025)
+- **Best Poster, 1st place**, Cancer Research Symposium, University at Buffalo (2023): "Post-Translational Modification of the Glucocorticoid Receptor in Treatment-Resistant Prostate Cancer" ([UB Medicine news](https://medicine.buffalo.edu/alumni/classnotes/news.host.html/content/shared/smbs/news/2023/10/pili-cancer-research-symposium-17804.detail.html))
+- Poster presentations: AACR Annual Meetings (2022–2026); AACR Advances in Prostate Cancer Research, Denver (2023); Great Lakes Nuclear Receptor Conference, Roswell Park (2023)
+
+## Peer review & editorial service
+- Editorial Board Member, *American Journal of Nano Research and Applications* (2024–2027)
+- Reviewer: *Scientific Reports*; MDPI *Cancers*, *Biomedicines*, *IJMS* (10 manuscripts); *Spectrochimica Acta Part A*
+
+## Experience & education
+- **Postdoctoral Associate**, University at Buffalo, Adelaiye-Ogala Lab (Apr 2022 – present)
+- **Project Fellow (SERB)**, Yogi Vemana University, India (Dec 2018 – Mar 2022)
+- **PhD, Cancer Biology**, Yogi Vemana University, India (2021)
+- **Integrated MSc, Biotechnology & Bioinformatics**, Yogi Vemana University, India (2015)
 
 ## GitHub stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=SurendraGulla&show_icons=true&hide_border=true&count_private=true)
 
 ## Contact
+- Email: sgulla@buffalo.edu
 - Lab: [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/), 875 Ellicott Street, Buffalo, NY 14203
-- ORCID: [0000-0003-1555-2046](https://orcid.org/0000-0003-1555-2046)
-- Google Scholar: [Surendra Gulla](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
-- LinkedIn: [surendra-g-4b0827201](https://www.linkedin.com/in/surendra-g-4b0827201/)
-- GitHub: [github.com/SurendraGulla](https://github.com/SurendraGulla)
+- ORCID: [0000-0003-1555-2046](https://orcid.org/0000-0003-1555-2046) · [Google Scholar](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/surendra-g-4b0827201/)
