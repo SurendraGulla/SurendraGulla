@@ -23,11 +23,11 @@ I'm a translational cancer biologist and computational genomics specialist. I st
 ## Expertise
 **Computational**
 - **ChIP-seq / ATAC-seq:** Bowtie2/BWA (GRCh38), MACS2, DiffBind, ChIPseeker, HOMER/MEME motifs, deepTools tracks
-- **Single-cell:** Seurat v5, Scanpy, ArchR, Monocle3, scVelo
-- **Bulk & multi-omics:** DESeq2, WGCNA, MOFA+, survival analysis (survival/survminer)
+- **Single-cell:** Seurat v5, Signac, ArchR, Monocle3
+- **Bulk & multi-omics:** DESeq2, limma, WGCNA, MOFA2, survival analysis (survival/survminer), ggplot2, ComplexHeatmap
 - **PDX genomics:** XenofilteR host-read removal, Mutect2, Manta
 - **Cohorts:** SU2C/PCF, TCGA-PRAD, cBioPortal, GEO
-- **Reproducibility:** R, Python, Bash, Snakemake/Nextflow, renv, conda, Docker, Git
+- **Language & reproducibility:** R / Bioconductor, R Markdown, renv, Git
 
 **Experimental**
 - PDX generation and maintenance; 3D organoid and spheroid drug screening; CTC isolation
