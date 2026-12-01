@@ -6,6 +6,16 @@ Postdoctoral researcher in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogal
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
 [![Lab](https://img.shields.io/badge/Lab-Adelaiye--Ogala%20Laboratory-005BBB)](https://adelaiye-ogala-laboratory.com/)
 
+## Currently working on
+- MECOM-driven AR cistrome reprogramming in treatment-resistant CRPC (ChIP-seq, ATAC-seq, RNA-seq)
+- AKT1-dependent GR-S134 phosphorylation and reprogrammed glucocorticoid receptor signaling after AR blockade
+- Multi-omic characterization of prostate cancer PDX and organoid models, including models from patients of African ancestry
+
+## Open to collaboration on
+- ChIP-seq / ATAC-seq analysis and transcription-factor cistrome studies
+- Multi-omics integration (RNA, chromatin, proteomics, single-cell)
+- Clinical cohort and survival analysis in advanced prostate cancer
+
 ## Expertise
 - **ChIP-seq / ATAC-seq:** Bowtie2/BWA (GRCh38), MACS2 peak calling, DiffBind differential binding, ChIPseeker annotation, HOMER/MEME motif analysis, deepTools tracks
 - **Multi-omics integration:** MOFA+, DESeq2, WGCNA, survival analysis (survival/survminer)
@@ -27,6 +37,11 @@ Full list: [ORCID](https://orcid.org/0000-0003-1555-2046) · [Google Scholar](ht
 ## Stack
 R · Python · Bash · Snakemake · Nextflow · Docker
 
+## GitHub stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=SurendraGulla&show_icons=true&hide_border=true&count_private=true)
+
 ## Contact
 - Lab: [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/), 875 Ellicott Street, Buffalo, NY 14203
 - ORCID: [0000-0003-1555-2046](https://orcid.org/0000-0003-1555-2046)
+- Google Scholar: [Surendra Gulla](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
+- GitHub: [github.com/SurendraGulla](https://github.com/SurendraGulla)
