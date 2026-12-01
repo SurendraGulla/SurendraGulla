@@ -1,8 +1,8 @@
-# Surendra Gulla, PhD — Postdoc | Bioinformatician
+# Surendra Gulla, PhD — Postdoc | Translational Cancer Biologist
 
 Postdoctoral Associate in the [Adelaiye-Ogala Laboratory](https://adelaiye-ogala-laboratory.com/) (PI: Remi Adelaiye-Ogala, PhD), Division of Hematology/Oncology, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo.
 
-I'm a translational cancer biologist and computational genomics specialist. I study transcriptional and chromatin-driven therapy resistance in castration-resistant prostate cancer (CRPC), and I combine PDX, organoid and CRISPR-Cas9 models with ChIP-seq, single-cell RNA/ATAC-seq and bulk transcriptomic analysis. In my first-author paper in *Cancer Research* (2026), I identified MECOM/EVI1 as a driver of AR-reprogrammed, enzalutamide-resistant CRPC. I received the 2025 AACR Scholar-in-Training Award (Prostate Cancer Foundation).
+I'm a translational cancer biologist with expertise in multi-omics data analysis (ChIP-seq, scRNA/ATAC-seq, bulk RNA-seq) in R. I study transcriptional and chromatin-driven therapy resistance in castration-resistant prostate cancer (CRPC), and I combine PDX, organoid and CRISPR-Cas9 models with multi-omic data to connect mechanism to patient-relevant biology. In my first-author paper in *Cancer Research* (2026), I identified MECOM/EVI1 as a driver of AR-reprogrammed, enzalutamide-resistant CRPC. I received the 2025 AACR Scholar-in-Training Award (Prostate Cancer Foundation).
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1555--2046-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1555-2046)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=6qrPyPwAAAAJ&hl=en)
@@ -21,13 +21,13 @@ I'm a translational cancer biologist and computational genomics specialist. I st
 - Preclinical therapeutic studies in PDX and organoid models of advanced prostate cancer
 
 ## Expertise
-**Computational**
-- **ChIP-seq / ATAC-seq:** Bowtie2/BWA (GRCh38), MACS2, DiffBind, ChIPseeker, HOMER/MEME motifs, deepTools tracks
+**Multi-omics data analysis (R)**
+- **ChIP-seq / ATAC-seq:** DiffBind differential binding, ChIPseeker annotation, peak overlap and motif interpretation
 - **Single-cell:** Seurat v5, Signac, ArchR, Monocle3
 - **Bulk & multi-omics:** DESeq2, limma, WGCNA, MOFA2, survival analysis (survival/survminer), ggplot2, ComplexHeatmap
-- **PDX genomics:** XenofilteR host-read removal, Mutect2, Manta
 - **Cohorts:** SU2C/PCF, TCGA-PRAD, cBioPortal, GEO
-- **Language & reproducibility:** R / Bioconductor, R Markdown, renv, Git
+- **Reproducibility:** R / Bioconductor, R Markdown, renv, Git
+- Upstream processing (alignment to GRCh38, MACS2 peak calling, PDX host-read removal) done with bioinformatics collaborators
 
 **Experimental**
 - PDX generation and maintenance; 3D organoid and spheroid drug screening; CTC isolation
